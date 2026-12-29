@@ -8,4 +8,4 @@ Scrivi qui due parole su questa camminata.
 
 ## Paseo Aguadulce
 
-Scrivi qui due parole su questa camminata.
+Passeggiata sul lungomare, bella al tramonto.
