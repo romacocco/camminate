@@ -4,7 +4,7 @@ Ciao! Qui raccolgo le mie passeggiate preferite in Almería.
 
 ## Paseo Roquetas
 
-Scrivi qui due parole su questa camminata.
+Passeggiata sul lungomare,di sera
 
 ## Paseo Aguadulce
 
