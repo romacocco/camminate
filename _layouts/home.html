@@ -1,0 +1,30 @@
+---
+layout: default
+---
+{{ content }}
+
+{%- comment -%}
+  Galleria automatica: mostra tutte le foto della cartella "foto".
+  Se la cartella non contiene foto, la sezione non compare.
+{%- endcomment -%}
+{%- assign tipi = ".jpg,.jpeg,.png,.webp,.gif" | split: "," -%}
+{%- assign file_ordinati = site.static_files | sort: "path" -%}
+{%- capture galleria -%}
+  {%- for f in file_ordinati -%}
+    {%- assign cartella = f.path | downcase | slice: 0, 6 -%}
+    {%- assign tipo = f.extname | downcase -%}
+    {%- if cartella == "/foto/" and tipi contains tipo -%}
+      {%- assign pezzi = f.path | split: "/" -%}
+      {%- capture indirizzo -%}{{ site.baseurl }}{% for p in pezzi offset: 1 %}/{{ p | url_encode | replace: "+", "%20" }}{% endfor %}{%- endcapture -%}
+      <a href="{{ indirizzo }}"><img src="{{ indirizzo }}" alt="Foto: {{ f.basename | escape }}" loading="lazy"></a>
+    {%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- if galleria != "" %}
+<style>
+  .galleria { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 8px; }
+  .galleria img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 6px; }
+</style>
+<h2 id="galleria">Galleria</h2>
+<div class="galleria">{{ galleria }}</div>
+{%- endif %}

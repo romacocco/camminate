@@ -1,0 +1,2 @@
+Metti qui le foto (JPG o PNG), poi fai Commit e Push con GitHub Desktop.
+Dopo un paio di minuti il sito le mostra da solo, nella sezione "Galleria".

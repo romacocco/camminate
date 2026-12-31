@@ -1,0 +1,5 @@
+# Alcune macchine fotografiche danno alle foto nomi che iniziano con "_"
+# (per esempio _DSC1234.JPG): senza questa riga il sito le ignorerebbe.
+include:
+  - "_*.[jJ][pP][gG]"
+  - "_*.[jJ][pP][eE][gG]"

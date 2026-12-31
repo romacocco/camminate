@@ -10,6 +10,8 @@ Passeggiata sul lungomare,di sera
 
 
 
-## Paseo Aguadulce
+## Paseo Aguadulce in canoa
 
-Passeggiata sul lungomare, bella al tramonto.
+In canoa, bella al tramonto.
+
+<img src="canoe.jpg" alt="In canoa ad Aguadulce" width="400">
